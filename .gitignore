@@ -1,0 +1,11 @@
+# Tooling / editor
+.claude/
+.omc/
+.playwright-mcp/
+
+# Temp screenshots
+desktop.png
+mobile.png
+hero-check.png
+mobile-hero.png
+page-*.png

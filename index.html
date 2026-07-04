@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>권혁용 강사 | 휴먼AI연구소 대표 | 생성형 AI·AX·AI 거버넌스 전문 강사</title>
+  <meta name="description" content="권혁용 강사는 생성형 AI 업무 활용, AX(AI Transformation), GEO 마케팅, AI 리터러시, AI 자동화, AI 거버넌스 분야를 실무 중심으로 교육하는 AI 전문 강사입니다. 기업, 공공기관, 교육기관, 소상공인을 위한 맞춤형 AI 강의를 제공합니다." />
+  <meta name="keywords" content="권혁용 강사, 휴먼AI연구소, AI강사, 생성형 AI 강의, AX, AI Transformation, AI 거버넌스, AI 리터러시, GEO 마케팅, AI 자동화, 기업 AI 교육, 공공기관 AI 교육" />
+  <meta name="author" content="권혁용" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="권혁용 강사 | 휴먼AI연구소 대표 | 생성형 AI·AX·AI 거버넌스 전문 강사" />
+  <meta property="og:description" content="생성형 AI 활용부터 AX, AI 거버넌스까지 현장 실무로 풀어내는 AI 전문 강사. 기업·공공기관·교육기관·소상공인 맞춤형 AI 교육." />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+
+  <style>
+    :root {
+      --navy: #1E3A5F;
+      --navy-dark: #162B47;
+      --ai-blue: #2563EB;
+      --ai-blue-dark: #1D4ED8;
+      --bg: #F8FAFC;
+      --bg-white: #FFFFFF;
+      --text-main: #1F2937;
+      --text-sub: #4B5563;
+      --white: #FFFFFF;
+      --border: #E5E9F0;
+      --max-width: 1160px;
+      --shadow-sm: 0 2px 10px rgba(30, 58, 95, 0.06);
+      --shadow-md: 0 8px 28px rgba(30, 58, 95, 0.10);
+      --radius: 16px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      color: var(--text-main);
+      background: var(--bg);
+      line-height: 1.6;
+      letter-spacing: -0.01em;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ============ Header ============ */
+    .header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: saturate(180%) blur(12px);
+      -webkit-backdrop-filter: saturate(180%) blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 66px;
+    }
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+    }
+    .logo img {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: block;
+    }
+    .logo span { color: var(--ai-blue); }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 34px;
+    }
+    .nav-menu {
+      display: flex;
+      gap: 30px;
+    }
+    .nav-menu a {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-sub);
+      transition: color 0.18s;
+    }
+    .nav-menu a:hover { color: var(--ai-blue); }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 20px;
+      background: var(--ai-blue);
+      color: var(--white);
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 10px;
+      transition: background 0.18s, transform 0.18s;
+    }
+    .nav-cta:hover { background: var(--ai-blue-dark); transform: translateY(-1px); }
+    .nav-toggle { display: none; }
+
+    /* ============ Buttons ============ */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 28px;
+      font-size: 16px;
+      font-weight: 700;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: transform 0.18s, box-shadow 0.18s, background 0.18s;
+      border: 1.5px solid transparent;
+    }
+    .btn-primary {
+      background: var(--ai-blue);
+      color: var(--white);
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.28);
+    }
+    .btn-primary:hover { background: var(--ai-blue-dark); transform: translateY(-2px); box-shadow: 0 10px 24px rgba(37, 99, 235, 0.34); }
+    .btn-ghost {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.85); }
+    .btn-outline {
+      background: var(--bg-white);
+      color: var(--navy);
+      border-color: var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    .btn-outline:hover { border-color: var(--ai-blue); color: var(--ai-blue); transform: translateY(-2px); }
+
+    /* ============ Hero ============ */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 55%, #10203a 100%);
+      color: var(--white);
+      padding: 150px 0 96px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: -120px; right: -120px;
+      width: 460px; height: 460px;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.35) 0%, rgba(37, 99, 235, 0) 68%);
+      pointer-events: none;
+    }
+    .hero .container {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      background: rgba(37, 99, 235, 0.18);
+      border: 1px solid rgba(37, 99, 235, 0.4);
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #BFD3FF;
+      margin-bottom: 22px;
+    }
+    .hero-badge .dot { width: 7px; height: 7px; border-radius: 50%; background: #60A5FA; }
+    .hero-name {
+      font-size: 22px;
+      font-weight: 600;
+      color: #9DB6E0;
+      margin-bottom: 10px;
+    }
+    .hero-name strong { color: var(--white); font-weight: 800; }
+    .hero-title {
+      font-size: 46px;
+      font-weight: 800;
+      line-height: 1.32;
+      letter-spacing: -0.03em;
+      margin-bottom: 22px;
+    }
+    .hero-title .hl { color: #7EA6F5; }
+    .hero-sub {
+      font-size: 18px;
+      line-height: 1.75;
+      color: #C7D3E6;
+      margin-bottom: 34px;
+      max-width: 560px;
+    }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+    .profile-frame {
+      position: relative;
+      width: 100%;
+      max-width: 380px;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      background: linear-gradient(160deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+    }
+    .profile-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .profile-tag {
+      position: absolute;
+      left: 18px;
+      bottom: 18px;
+      right: 18px;
+      background: rgba(16, 32, 58, 0.72);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+    .profile-tag .p-name { font-size: 18px; font-weight: 800; color: #fff; }
+    .profile-tag .p-role { font-size: 13.5px; font-weight: 500; color: #9DB6E0; margin-top: 2px; }
+
+    /* ============ Section base ============ */
+    .section { padding: 96px 0; }
+    .section-alt { background: var(--bg-white); }
+    .section-head {
+      max-width: 760px;
+      margin: 0 auto 52px;
+      text-align: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ai-blue);
+      letter-spacing: 0.04em;
+      margin-bottom: 14px;
+    }
+    .section-title {
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1.4;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+    }
+    .section-intro {
+      margin-top: 18px;
+      font-size: 17px;
+      line-height: 1.75;
+      color: var(--text-sub);
+    }
+
+    /* ============ About ============ */
+    .about-body {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .about-body p {
+      font-size: 17.5px;
+      line-height: 1.9;
+      color: var(--text-sub);
+      margin-bottom: 22px;
+    }
+    .about-body p:last-of-type { margin-bottom: 0; }
+    .about-body strong { color: var(--navy); font-weight: 700; }
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 40px;
+    }
+    .tag {
+      padding: 10px 20px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--navy);
+      transition: background 0.18s, color 0.18s, border-color 0.18s;
+    }
+    .tag:hover { background: var(--ai-blue); color: var(--white); border-color: var(--ai-blue); }
+
+    /* ============ Career ============ */
+    .career-list {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .career-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      font-size: 17px;
+      font-weight: 500;
+      color: var(--text-main);
+      transition: transform 0.18s, box-shadow 0.18s;
+    }
+    .career-item:hover { transform: translateX(4px); box-shadow: var(--shadow-sm); }
+    .career-item .mark {
+      flex-shrink: 0;
+      width: 26px; height: 26px;
+      border-radius: 8px;
+      background: var(--ai-blue);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 800;
+      margin-top: 1px;
+    }
+    .career-item.highlight {
+      background: linear-gradient(120deg, rgba(37,99,235,0.08), rgba(30,58,95,0.05));
+      border-color: rgba(37, 99, 235, 0.35);
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    /* ============ Lecture ============ */
+    .lecture-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .lecture-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+    .lecture-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(37, 99, 235, 0.4);
+    }
+    .lecture-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 46px; height: 46px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--ai-blue), var(--navy));
+      color: var(--white);
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+    .lecture-card h3 {
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+    .lecture-card p {
+      font-size: 15.5px;
+      line-height: 1.75;
+      color: var(--text-sub);
+    }
+
+    /* ============ Contact ============ */
+    .contact {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
+      color: var(--white);
+    }
+    .contact .section-title { color: var(--white); }
+    .contact .eyebrow { color: #7EA6F5; }
+    .contact .section-intro { color: #C7D3E6; }
+    .contact-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 900px;
+      margin: 0 auto 40px;
+    }
+    .contact-card {
+      display: block;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      text-align: center;
+      transition: background 0.18s, transform 0.18s, border-color 0.18s;
+    }
+    .contact-card:hover {
+      background: rgba(255, 255, 255, 0.11);
+      transform: translateY(-4px);
+      border-color: rgba(126, 166, 245, 0.6);
+    }
+    .contact-card .ic {
+      font-size: 26px;
+      margin-bottom: 12px;
+    }
+    .contact-card .label {
+      font-size: 14px;
+      font-weight: 600;
+      color: #9DB6E0;
+      margin-bottom: 6px;
+    }
+    .contact-card .value {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--white);
+      word-break: break-all;
+    }
+    .contact-actions {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .contact .btn-outline { background: rgba(255,255,255,0.1); color: var(--white); border-color: rgba(255,255,255,0.4); }
+    .contact .btn-outline:hover { background: rgba(255,255,255,0.2); color: var(--white); border-color: var(--white); }
+
+    /* ============ Footer ============ */
+    .footer {
+      background: var(--navy-dark);
+      color: #9DB6E0;
+      padding: 40px 0;
+      text-align: center;
+    }
+    .footer .f-name {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+    .footer .f-role { font-size: 15px; margin-bottom: 16px; }
+    .footer .f-copy { font-size: 13.5px; color: #6B84AD; }
+
+    /* ============ Responsive ============ */
+    @media (max-width: 900px) {
+      .hero .container { grid-template-columns: 1fr; gap: 40px; }
+      .hero-visual { order: 2; }
+      .lecture-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 720px) {
+      .nav-menu { display: none; }
+      .nav-cta { display: none; }
+      .nav-toggle {
+        display: inline-flex;
+        flex-direction: column;
+        gap: 5px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 6px;
+      }
+      .nav-toggle span { width: 24px; height: 2px; background: var(--navy); border-radius: 2px; }
+
+      .hero { padding: 122px 0 72px; }
+      .hero-title { font-size: 33px; }
+      .hero-sub { font-size: 16.5px; }
+      .hero-actions .btn { flex: 1 1 100%; }
+
+      .section { padding: 68px 0; }
+      .section-title { font-size: 27px; }
+      .lecture-grid { grid-template-columns: 1fr; }
+      .contact-cards { grid-template-columns: 1fr; }
+      .contact-actions .btn { flex: 1 1 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============ Header ============ -->
+  <header class="header">
+    <div class="container">
+      <a href="#hero" class="logo"><img src="logo.png" alt="휴먼AI연구소 로고" />권혁용 <span>강사</span></a>
+      <nav class="nav">
+        <div class="nav-menu">
+          <a href="#about">소개</a>
+          <a href="#career">경력</a>
+          <a href="#lecture">강의분야</a>
+          <a href="#contact">연락처</a>
+        </div>
+        <a href="mailto:hukyoung84@naver.com" class="nav-cta">강의 문의하기</a>
+      </nav>
+      <button class="nav-toggle" aria-label="메뉴">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ Hero ============ -->
+  <section id="hero" class="hero">
+    <div class="container">
+      <div class="hero-text">
+        <span class="hero-badge"><span class="dot"></span>AI 전문 강사 · 자문 · 협업</span>
+        <p class="hero-name"><strong>권혁용 강사</strong> · 휴먼AI연구소 대표</p>
+        <h1 class="hero-title">
+          생성형 AI 활용부터 <span class="hl">AX(AI Transformation)</span>,
+          AI 거버넌스까지<br />현장 실무로 풀어내는 AI 전문 강사
+        </h1>
+        <p class="hero-sub">
+          세종대학교 전자공학 석사 및 한화큐셀 연구원 출신의 이공계 실무 기반을 바탕으로,
+          기업·공공기관·교육기관·소상공인을 위한 맞춤형 AI 교육을 제공합니다.
+        </p>
+        <div class="hero-actions">
+          <a href="mailto:hukyoung84@naver.com" class="btn btn-primary">강의 문의하기</a>
+          <a href="https://blog.naver.com/levelupai" target="_blank" rel="noopener" class="btn btn-ghost">블로그 보기</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="profile-frame">
+          <img src="profile.png" alt="권혁용 강사 프로필 사진" />
+          <div class="profile-tag">
+            <div class="p-name">권혁용 강사</div>
+            <div class="p-role">휴먼AI연구소 대표 · AI 전문 강사</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ About ============ -->
+  <section id="about" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT</span>
+        <h2 class="section-title">AI를 이해하고, 활용하고,<br />조직에 안전하게 도입하도록 돕습니다</h2>
+      </div>
+      <div class="about-body">
+        <p>
+          권혁용 강사는 생성형 AI 활용부터 AX(AI Transformation), AI 거버넌스까지
+          현장 실무 관점에서 체계적으로 풀어내는 <strong>AI 전문 강사</strong>입니다.
+        </p>
+        <p>
+          세종대학교 전자공학 석사 및 한화큐셀 연구원 출신으로, 이공계 기반의 기술 이해와
+          산업 현장 경험을 함께 갖추고 있습니다. 이를 바탕으로 AI를 단순한 도구 활용에 그치지 않고,
+          <strong>조직의 업무 혁신, AI 전환 전략, 책임 있는 AI 도입 체계</strong>까지 연결해 전달합니다.
+        </p>
+        <p>
+          현재 <strong>휴먼AI연구소 대표</strong>로 활동하며 기업, 공공기관, 교육기관, 소상공인 등
+          다양한 대상을 위한 맞춤형 AI 교육을 진행하고 있습니다. 생성형 AI 업무 활용, AX(AI Transformation),
+          GEO 마케팅, AI 리터러시, AI 자동화, AI 거버넌스 등 AI 시대에 필요한 핵심 역량을 실무 중심으로 교육합니다.
+        </p>
+        <div class="tag-list">
+          <span class="tag">생성형 AI</span>
+          <span class="tag">AX(AI Transformation)</span>
+          <span class="tag">GEO 마케팅</span>
+          <span class="tag">AI 리터러시</span>
+          <span class="tag">AI 자동화</span>
+          <span class="tag">AI 거버넌스</span>
+          <span class="tag">기업 교육</span>
+          <span class="tag">공공기관 교육</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Career ============ -->
+  <section id="career" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CAREER</span>
+        <h2 class="section-title">주요 경력</h2>
+        <p class="section-intro">
+          권혁용 강사는 AI 교육, 디지털 전환, AX(AI Transformation), AI 거버넌스 분야에서
+          다양한 기관과 기업을 대상으로 강의와 자문을 진행해왔습니다.
+        </p>
+      </div>
+      <div class="career-list">
+        <div class="career-item"><span class="mark">✓</span>휴먼AI연구소 대표</div>
+        <div class="career-item"><span class="mark">✓</span>디지털융합교육원 지도교수</div>
+        <div class="career-item"><span class="mark">✓</span>미래융합AI교육원 전임교수</div>
+        <div class="career-item"><span class="mark">✓</span>한국AI리터러시강사협회 사무총장</div>
+        <div class="career-item"><span class="mark">✓</span>서울국제AI영화제(SIAFF) 심사위원장</div>
+        <div class="career-item"><span class="mark">✓</span>삼성디스플레이, 삼성전기, 현대자동차, LG, LG유플러스 등 대기업 출강</div>
+        <div class="career-item"><span class="mark">✓</span>경기도인재개발원, 국립외교원 등 공공기관 출강</div>
+        <div class="career-item highlight"><span class="mark">★</span>『AI 거버넌스』 시리즈 포함 저서·공저 7권 집필</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Lecture ============ -->
+  <section id="lecture" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">LECTURE</span>
+        <h2 class="section-title">강의 분야</h2>
+        <p class="section-intro">
+          권혁용 강사는 AI를 이해하고, 활용하고, 조직에 안전하게 도입하기 위한
+          다양한 강의를 제공합니다.
+        </p>
+      </div>
+      <div class="lecture-grid">
+        <div class="lecture-card">
+          <div class="lecture-num">1</div>
+          <h3>생성형 AI 업무 활용</h3>
+          <p>ChatGPT 등 생성형 AI 도구를 활용해 문서 작성, 기획, 분석, 콘텐츠 제작, 업무 효율화에 적용하는 방법을 교육합니다.</p>
+        </div>
+        <div class="lecture-card">
+          <div class="lecture-num">2</div>
+          <h3>AX(AI Transformation)</h3>
+          <p>조직 단위의 AI 전환 전략과 실행 방안을 다룹니다. 단순한 AI 도구 교육을 넘어, 조직의 업무 프로세스와 의사결정 구조에 AI를 어떻게 도입하고 확산할지 실무 중심으로 제시합니다.</p>
+        </div>
+        <div class="lecture-card">
+          <div class="lecture-num">3</div>
+          <h3>GEO 마케팅</h3>
+          <p>생성형 AI 검색 환경에 대응하는 GEO 전략을 다룹니다. 브랜드와 콘텐츠가 AI 기반 검색·추천 환경에서 효과적으로 발견될 수 있도록 실무 중심의 방법을 제시합니다.</p>
+        </div>
+        <div class="lecture-card">
+          <div class="lecture-num">4</div>
+          <h3>AI 리터러시</h3>
+          <p>AI의 기본 개념, 활용 가능성, 한계, 윤리적 쟁점을 이해하고, 개인과 조직이 AI를 올바르게 활용할 수 있는 역량을 기릅니다.</p>
+        </div>
+        <div class="lecture-card">
+          <div class="lecture-num">5</div>
+          <h3>AI 자동화</h3>
+          <p>MCP, AI 에이전트 등 최신 AI 자동화 흐름을 바탕으로 반복 업무를 줄이고 생산성을 높이는 실무 활용 방안을 안내합니다.</p>
+        </div>
+        <div class="lecture-card">
+          <div class="lecture-num">6</div>
+          <h3>AI 거버넌스</h3>
+          <p>조직의 AI 도입 원칙, 리스크 관리, 책임 있는 AI 활용 기준을 다룹니다. 기업과 기관이 AI를 안전하고 지속 가능하게 도입할 수 있도록 실무 중심의 방향을 제시합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Contact ============ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CONTACT</span>
+        <h2 class="section-title">강의·자문·협업 문의</h2>
+        <p class="section-intro">강의, 자문, 협업 문의는 아래 연락처로 가능합니다.</p>
+      </div>
+      <div class="contact-cards">
+        <a href="mailto:hukyoung84@naver.com" class="contact-card">
+          <div class="ic">✉️</div>
+          <div class="label">이메일</div>
+          <div class="value">hukyoung84@naver.com</div>
+        </a>
+        <a href="tel:01092796630" class="contact-card">
+          <div class="ic">📞</div>
+          <div class="label">휴대폰</div>
+          <div class="value">010-9279-6630</div>
+        </a>
+        <a href="https://blog.naver.com/levelupai" target="_blank" rel="noopener" class="contact-card">
+          <div class="ic">📝</div>
+          <div class="label">블로그</div>
+          <div class="value">blog.naver.com/levelupai</div>
+        </a>
+      </div>
+      <div class="contact-actions">
+        <a href="mailto:hukyoung84@naver.com" class="btn btn-primary">이메일로 문의하기</a>
+        <a href="tel:01092796630" class="btn btn-outline">전화 문의하기</a>
+        <a href="https://blog.naver.com/levelupai" target="_blank" rel="noopener" class="btn btn-outline">블로그 방문하기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="f-name">권혁용 강사</div>
+      <div class="f-role">휴먼AI연구소 대표</div>
+      <div class="f-copy">© 2026 권혁용. All rights reserved.</div>
+    </div>
+  </footer>
+
+</body>
+</html>
